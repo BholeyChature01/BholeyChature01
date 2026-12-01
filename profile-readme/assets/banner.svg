@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="t d">
+<title id="t">Jaskaran Singh</title>
+<desc id="d">Mechatronics engineering student building propulsion and flight hardware, with a line drawing of a truncated aerospike nozzle and its plume.</desc>
+<defs>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#0F1A26" stroke-width="1"/></pattern>
+<linearGradient id="plume" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#FF7A33" stop-opacity=".8"/><stop offset=".5" stop-color="#FF7A33" stop-opacity=".28"/><stop offset="1" stop-color="#FF7A33" stop-opacity="0"/></linearGradient>
+<style>
+.name{font:600 40px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#E6EEF7;letter-spacing:-.5px}
+.sub{font:400 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#94A9BF}
+.tag{font:400 11px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#5E748B}
+.note{font:400 10.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#5E748B}
+.line{fill:#0F1823;stroke:#7FA6C4;stroke-width:1.2;stroke-linejoin:round}
+.draw{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.2s cubic-bezier(.3,.6,.2,1) both}
+.plume{animation:fade 1.8s ease-out 1.4s both}
+.shock{fill:#FFD2A8;animation:pulse 2.8s ease-in-out infinite}
+.s2{animation-delay:.5s} .s3{animation-delay:1s}
+.recirc{fill:none;stroke:#FF7A33;stroke-width:1;stroke-dasharray:3 4;animation:dash 3s linear infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.2}50%{opacity:.85}}
+@keyframes dash{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect width="900" height="260" rx="10" fill="#0A1119"/>
+<rect width="900" height="260" rx="10" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="899" height="259" rx="10" fill="none" stroke="#1F3144"/>
+<path d="M420 260C520 20 760 -5 895 60" fill="none" stroke="#18283A" stroke-width="1"/>
+<circle r="2.4" fill="#5CC8E8"><animateMotion dur="18s" repeatCount="indefinite" path="M420 260C520 20 760 -5 895 60"/></circle>
+<path d="M440 130H890" stroke="#1B2B3C" stroke-dasharray="6 5"/>
+
+<g class="plume">
+<path d="M606 105C700 112 780 118 860 130C780 142 700 148 606 155Z" fill="url(#plume)"/>
+<ellipse class="shock" cx="752" cy="130" rx="11" ry="4"/>
+<ellipse class="shock s2" cx="792" cy="130" rx="8.5" ry="3.2"/>
+<ellipse class="shock s3" cx="826" cy="130" rx="6" ry="2.4"/>
+<ellipse class="recirc" cx="729" cy="130" rx="11" ry="5"/>
+</g>
+
+<path class="line draw" pathLength="1" d="M505 112C570 114 630 115 716 124L716 136C630 145 570 146 505 148Z" transform="translate(0,-0)"/>
+<path class="line draw" pathLength="1" d="M505 92H582L606 105L594 105L578 99H505Z"/>
+<path class="line draw" pathLength="1" d="M505 168H582L606 155L594 155L578 161H505Z"/>
+<path class="line draw" pathLength="1" d="M505 92H470V168H505" fill="none"/>
+
+<path d="M722 141V196" stroke="#5E748B" stroke-width="1"/>
+<text class="note" x="730" y="209" text-anchor="end">Truncated base, passive back-pressure</text>
+
+<text class="name" x="40" y="112">Jaskaran Singh</text>
+<text class="sub" x="40" y="146">Mechatronics engineering student building</text>
+<text class="sub" x="40" y="167">propulsion and flight hardware.</text>
+<text class="tag" x="40" y="228">github.com/BholeyChature01</text>
+</svg>
