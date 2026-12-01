@@ -1,53 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d">
 <title id="t">Jaskaran Singh</title>
-<desc id="d">Mechatronics engineering student building propulsion and flight hardware, with a line drawing of a truncated aerospike nozzle and its plume.</desc>
+<desc id="d">Mechatronics engineering student building propulsion and flight hardware, with a glowing line drawing of a truncated aerospike nozzle.</desc>
 <defs>
-<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#0F1A26" stroke-width="1"/></pattern>
-<linearGradient id="plume" x1="0" x2="1" y1="0" y2="0">
-<stop offset="0" stop-color="#FF7A33" stop-opacity=".8"/><stop offset=".5" stop-color="#FF7A33" stop-opacity=".28"/><stop offset="1" stop-color="#FF7A33" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="bgA" cx=".82" cy=".5" r=".6"><stop offset="0" stop-color="#FF7A33" stop-opacity=".16"/><stop offset="1" stop-color="#FF7A33" stop-opacity="0"/></radialGradient>
+<radialGradient id="bgB" cx=".1" cy=".05" r=".6"><stop offset="0" stop-color="#5CC8E8" stop-opacity=".12"/><stop offset="1" stop-color="#5CC8E8" stop-opacity="0"/></radialGradient>
+<linearGradient id="nm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A9C4DE"/></linearGradient>
+<linearGradient id="plume" x1="0" x2="1"><stop offset="0" stop-color="#FFB070" stop-opacity=".95"/><stop offset=".35" stop-color="#FF7A33" stop-opacity=".5"/><stop offset="1" stop-color="#FF7A33" stop-opacity="0"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#16263A"/><stop offset="1" stop-color="#0C1622"/></linearGradient>
 <style>
-.name{font:600 40px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#E6EEF7;letter-spacing:-.5px}
-.sub{font:400 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#94A9BF}
-.tag{font:400 11px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#5E748B}
-.note{font:400 10.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#5E748B}
-.line{fill:#0F1823;stroke:#7FA6C4;stroke-width:1.2;stroke-linejoin:round}
+.name{font:700 44px 'Segoe UI','Helvetica Neue',Arial,sans-serif;letter-spacing:-1px;fill:url(#nm)}
+.sub{font:400 16px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9AB0C6}
+.chip{font:500 11.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#B9CCDF}
+.tag{font:400 11px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#60768D}
+.note{font:400 10.5px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#60768D}
+.line{fill:url(#metal);stroke:#86B4D6;stroke-width:1.3;stroke-linejoin:round}
 .draw{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.2s cubic-bezier(.3,.6,.2,1) both}
-.plume{animation:fade 1.8s ease-out 1.4s both}
-.shock{fill:#FFD2A8;animation:pulse 2.8s ease-in-out infinite}
-.s2{animation-delay:.5s} .s3{animation-delay:1s}
+.plume{animation:fade 1.8s ease-out 1.5s both}
+.shock{fill:#FFE0C2;animation:pulse 2.8s ease-in-out infinite} .s2{animation-delay:.5s} .s3{animation-delay:1s}
 .recirc{fill:none;stroke:#FF7A33;stroke-width:1;stroke-dasharray:3 4;animation:dash 3s linear infinite}
+.tw{animation:tw 5s ease-in-out infinite} .t1{animation-delay:1s} .t2{animation-delay:2.2s} .t3{animation-delay:3.4s}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes pulse{0%,100%{opacity:.2}50%{opacity:.85}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.95}}
 @keyframes dash{to{stroke-dashoffset:-14}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.8}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </defs>
-<rect width="900" height="260" rx="10" fill="#0A1119"/>
-<rect width="900" height="260" rx="10" fill="url(#grid)"/>
-<rect x=".5" y=".5" width="899" height="259" rx="10" fill="none" stroke="#1F3144"/>
-<path d="M420 260C520 20 760 -5 895 60" fill="none" stroke="#18283A" stroke-width="1"/>
-<circle r="2.4" fill="#5CC8E8"><animateMotion dur="18s" repeatCount="indefinite" path="M420 260C520 20 760 -5 895 60"/></circle>
-<path d="M440 130H890" stroke="#1B2B3C" stroke-dasharray="6 5"/>
-
-<g class="plume">
-<path d="M606 105C700 112 780 118 860 130C780 142 700 148 606 155Z" fill="url(#plume)"/>
-<ellipse class="shock" cx="752" cy="130" rx="11" ry="4"/>
-<ellipse class="shock s2" cx="792" cy="130" rx="8.5" ry="3.2"/>
-<ellipse class="shock s3" cx="826" cy="130" rx="6" ry="2.4"/>
-<ellipse class="recirc" cx="729" cy="130" rx="11" ry="5"/>
+<rect width="900" height="300" rx="12" fill="#070C13"/>
+<rect width="900" height="300" rx="12" fill="url(#bgA)"/>
+<rect width="900" height="300" rx="12" fill="url(#bgB)"/>
+<circle class="tw t0" cx="631" cy="52" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="349" cy="32" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="396" cy="107" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="359" cy="143" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="338" cy="36" r="0.8" fill="#9FB8D0" opacity=".45"/><circle class="tw t1" cx="728" cy="31" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="392" cy="155" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="360" cy="225" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="426" cy="71" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="363" cy="161" r="1" fill="#9FB8D0" opacity=".45"/><circle class="tw t2" cx="706" cy="26" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="347" cy="156" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="596" cy="121" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="853" cy="44" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="615" cy="157" r="1" fill="#9FB8D0" opacity=".45"/><circle class="tw t3" cx="485" cy="40" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="884" cy="177" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="681" cy="38" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="364" cy="158" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="510" cy="141" r="1" fill="#9FB8D0" opacity=".45"/><circle class="tw t0" cx="844" cy="123" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="776" cy="163" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="670" cy="90" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="484" cy="192" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="383" cy="161" r="0.8" fill="#9FB8D0" opacity=".45"/><circle class="tw t1" cx="837" cy="140" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="759" cy="87" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="374" cy="44" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="728" cy="56" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="455" cy="139" r="0.8" fill="#9FB8D0" opacity=".45"/><circle class="tw t2" cx="340" cy="185" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="871" cy="160" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="648" cy="191" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="808" cy="162" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="370" cy="229" r="0.6" fill="#9FB8D0" opacity=".45"/><circle class="tw t3" cx="576" cy="135" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="366" cy="29" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="617" cy="179" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="756" cy="86" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="695" cy="185" r="0.8" fill="#9FB8D0" opacity=".45"/><circle class="tw t0" cx="323" cy="132" r="0.8" fill="#9FB8D0" opacity=".45"/><circle cx="472" cy="170" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="805" cy="29" r="0.6" fill="#9FB8D0" opacity=".45"/><circle cx="594" cy="47" r="1" fill="#9FB8D0" opacity=".45"/><circle cx="553" cy="115" r="0.8" fill="#9FB8D0" opacity=".45"/><circle class="tw t1" cx="808" cy="34" r="0.6" fill="#9FB8D0" opacity=".45"/>
+<g transform="rotate(-14 640 150)"><g fill="none" stroke="#14273A"><ellipse cx="640" cy="150" rx="330" ry="110"/><ellipse cx="640" cy="150" rx="230" ry="70"/></g>
+<circle r="2.6" fill="#5CC8E8" filter="url(#glow)"><animateMotion dur="22s" repeatCount="indefinite" path="M970 150A330 110 0 1 1 969.9 150"/></circle></g>
+<path d="M452 150H880" stroke="#1B2D40" stroke-dasharray="6 5"/>
+<g class="plume" filter="url(#glow)">
+<path d="M606 123C700 131 780 137 866 150C780 163 700 169 606 177Z" fill="url(#plume)"/>
 </g>
-
-<path class="line draw" pathLength="1" d="M505 112C570 114 630 115 716 124L716 136C630 145 570 146 505 148Z" transform="translate(0,-0)"/>
-<path class="line draw" pathLength="1" d="M505 92H582L606 105L594 105L578 99H505Z"/>
-<path class="line draw" pathLength="1" d="M505 168H582L606 155L594 155L578 161H505Z"/>
-<path class="line draw" pathLength="1" d="M505 92H470V168H505" fill="none"/>
-
-<path d="M722 141V196" stroke="#5E748B" stroke-width="1"/>
-<text class="note" x="730" y="209" text-anchor="end">Truncated base, passive back-pressure</text>
-
-<text class="name" x="40" y="112">Jaskaran Singh</text>
-<text class="sub" x="40" y="146">Mechatronics engineering student building</text>
-<text class="sub" x="40" y="167">propulsion and flight hardware.</text>
-<text class="tag" x="40" y="228">github.com/BholeyChature01</text>
+<g class="plume">
+<ellipse class="shock" cx="752" cy="150" rx="12" ry="4.4"/><ellipse class="shock s2" cx="794" cy="150" rx="9" ry="3.4"/><ellipse class="shock s3" cx="830" cy="150" rx="6" ry="2.5"/>
+<ellipse class="recirc" cx="729" cy="150" rx="11" ry="5.5"/>
+</g>
+<path class="line draw" pathLength="1" d="M505 132C570 134 630 135 716 144L716 156C630 165 570 166 505 168Z"/>
+<path class="line draw" pathLength="1" d="M505 112H582L606 125L594 125L578 119H505Z"/>
+<path class="line draw" pathLength="1" d="M505 188H582L606 175L594 175L578 181H505Z"/>
+<path class="line draw" pathLength="1" d="M505 112H470V188H505" fill="none"/>
+<path d="M722 161V222" stroke="#60768D"/><circle cx="722" cy="161" r="2" fill="#60768D"/>
+<text class="note" x="732" y="236" text-anchor="end">truncated base / passive back-pressure</text>
+<text class="name" x="40" y="118">Jaskaran Singh</text>
+<text class="sub" x="40" y="152">Mechatronics engineering student building</text>
+<text class="sub" x="40" y="174">propulsion and flight hardware.</text>
+<rect x="40" y="206" width="84" height="26" rx="13" fill="#0C1521" stroke="#26405A"/><text class="chip" x="82.0" y="223" text-anchor="middle">Propulsion</text><rect x="132" y="206" width="122" height="26" rx="13" fill="#0C1521" stroke="#26405A"/><text class="chip" x="193.0" y="223" text-anchor="middle">Embedded systems</text><rect x="262" y="206" width="84" height="26" rx="13" fill="#0C1521" stroke="#26405A"/><text class="chip" x="304.0" y="223" text-anchor="middle">Simulation</text>
+<line x1="20" x2="20" y1="296" y2="288" stroke="#1E3044"/><line x1="30" x2="30" y1="296" y2="288" stroke="#1E3044"/><line x1="40" x2="40" y1="296" y2="288" stroke="#1E3044"/><line x1="50" x2="50" y1="296" y2="282" stroke="#1E3044"/><line x1="60" x2="60" y1="296" y2="288" stroke="#1E3044"/><line x1="70" x2="70" y1="296" y2="288" stroke="#1E3044"/><line x1="80" x2="80" y1="296" y2="288" stroke="#1E3044"/><line x1="90" x2="90" y1="296" y2="288" stroke="#1E3044"/><line x1="100" x2="100" y1="296" y2="282" stroke="#1E3044"/><line x1="110" x2="110" y1="296" y2="288" stroke="#1E3044"/><line x1="120" x2="120" y1="296" y2="288" stroke="#1E3044"/><line x1="130" x2="130" y1="296" y2="288" stroke="#1E3044"/><line x1="140" x2="140" y1="296" y2="288" stroke="#1E3044"/><line x1="150" x2="150" y1="296" y2="282" stroke="#1E3044"/><line x1="160" x2="160" y1="296" y2="288" stroke="#1E3044"/><line x1="170" x2="170" y1="296" y2="288" stroke="#1E3044"/><line x1="180" x2="180" y1="296" y2="288" stroke="#1E3044"/><line x1="190" x2="190" y1="296" y2="288" stroke="#1E3044"/><line x1="200" x2="200" y1="296" y2="282" stroke="#1E3044"/><line x1="210" x2="210" y1="296" y2="288" stroke="#1E3044"/><line x1="220" x2="220" y1="296" y2="288" stroke="#1E3044"/><line x1="230" x2="230" y1="296" y2="288" stroke="#1E3044"/><line x1="240" x2="240" y1="296" y2="288" stroke="#1E3044"/><line x1="250" x2="250" y1="296" y2="282" stroke="#1E3044"/><line x1="260" x2="260" y1="296" y2="288" stroke="#1E3044"/><line x1="270" x2="270" y1="296" y2="288" stroke="#1E3044"/><line x1="280" x2="280" y1="296" y2="288" stroke="#1E3044"/><line x1="290" x2="290" y1="296" y2="288" stroke="#1E3044"/><line x1="300" x2="300" y1="296" y2="282" stroke="#1E3044"/><line x1="310" x2="310" y1="296" y2="288" stroke="#1E3044"/><line x1="320" x2="320" y1="296" y2="288" stroke="#1E3044"/><line x1="330" x2="330" y1="296" y2="288" stroke="#1E3044"/><line x1="340" x2="340" y1="296" y2="288" stroke="#1E3044"/><line x1="350" x2="350" y1="296" y2="282" stroke="#1E3044"/><line x1="360" x2="360" y1="296" y2="288" stroke="#1E3044"/><line x1="370" x2="370" y1="296" y2="288" stroke="#1E3044"/><line x1="380" x2="380" y1="296" y2="288" stroke="#1E3044"/><line x1="390" x2="390" y1="296" y2="288" stroke="#1E3044"/><line x1="400" x2="400" y1="296" y2="282" stroke="#1E3044"/><line x1="410" x2="410" y1="296" y2="288" stroke="#1E3044"/><line x1="420" x2="420" y1="296" y2="288" stroke="#1E3044"/><line x1="430" x2="430" y1="296" y2="288" stroke="#1E3044"/><line x1="440" x2="440" y1="296" y2="288" stroke="#1E3044"/><line x1="450" x2="450" y1="296" y2="282" stroke="#1E3044"/><line x1="460" x2="460" y1="296" y2="288" stroke="#1E3044"/><line x1="470" x2="470" y1="296" y2="288" stroke="#1E3044"/><line x1="480" x2="480" y1="296" y2="288" stroke="#1E3044"/><line x1="490" x2="490" y1="296" y2="288" stroke="#1E3044"/><line x1="500" x2="500" y1="296" y2="282" stroke="#1E3044"/><line x1="510" x2="510" y1="296" y2="288" stroke="#1E3044"/><line x1="520" x2="520" y1="296" y2="288" stroke="#1E3044"/><line x1="530" x2="530" y1="296" y2="288" stroke="#1E3044"/><line x1="540" x2="540" y1="296" y2="288" stroke="#1E3044"/><line x1="550" x2="550" y1="296" y2="282" stroke="#1E3044"/><line x1="560" x2="560" y1="296" y2="288" stroke="#1E3044"/><line x1="570" x2="570" y1="296" y2="288" stroke="#1E3044"/><line x1="580" x2="580" y1="296" y2="288" stroke="#1E3044"/><line x1="590" x2="590" y1="296" y2="288" stroke="#1E3044"/><line x1="600" x2="600" y1="296" y2="282" stroke="#1E3044"/><line x1="610" x2="610" y1="296" y2="288" stroke="#1E3044"/><line x1="620" x2="620" y1="296" y2="288" stroke="#1E3044"/><line x1="630" x2="630" y1="296" y2="288" stroke="#1E3044"/><line x1="640" x2="640" y1="296" y2="288" stroke="#1E3044"/><line x1="650" x2="650" y1="296" y2="282" stroke="#1E3044"/><line x1="660" x2="660" y1="296" y2="288" stroke="#1E3044"/><line x1="670" x2="670" y1="296" y2="288" stroke="#1E3044"/><line x1="680" x2="680" y1="296" y2="288" stroke="#1E3044"/><line x1="690" x2="690" y1="296" y2="288" stroke="#1E3044"/><line x1="700" x2="700" y1="296" y2="282" stroke="#1E3044"/><line x1="710" x2="710" y1="296" y2="288" stroke="#1E3044"/><line x1="720" x2="720" y1="296" y2="288" stroke="#1E3044"/><line x1="730" x2="730" y1="296" y2="288" stroke="#1E3044"/><line x1="740" x2="740" y1="296" y2="288" stroke="#1E3044"/><line x1="750" x2="750" y1="296" y2="282" stroke="#1E3044"/><line x1="760" x2="760" y1="296" y2="288" stroke="#1E3044"/><line x1="770" x2="770" y1="296" y2="288" stroke="#1E3044"/><line x1="780" x2="780" y1="296" y2="288" stroke="#1E3044"/><line x1="790" x2="790" y1="296" y2="288" stroke="#1E3044"/><line x1="800" x2="800" y1="296" y2="282" stroke="#1E3044"/><line x1="810" x2="810" y1="296" y2="288" stroke="#1E3044"/><line x1="820" x2="820" y1="296" y2="288" stroke="#1E3044"/><line x1="830" x2="830" y1="296" y2="288" stroke="#1E3044"/><line x1="840" x2="840" y1="296" y2="288" stroke="#1E3044"/><line x1="850" x2="850" y1="296" y2="282" stroke="#1E3044"/><line x1="860" x2="860" y1="296" y2="288" stroke="#1E3044"/><line x1="870" x2="870" y1="296" y2="288" stroke="#1E3044"/><line x1="880" x2="880" y1="296" y2="288" stroke="#1E3044"/>
+<rect x=".5" y=".5" width="899" height="299" rx="12" fill="none" stroke="#1E3248"/>
 </svg>
