@@ -6,11 +6,11 @@
 
 I'm a third-year Mechatronics Engineering student. I work on propulsion and flight-adjacent hardware: modelling it, simulating it, and building the instrumentation to test it.
 
-My main research is on truncated aerospike nozzles, using CFD and experiments to study base pressure, recirculation and plume behaviour. Alongside that, I build telemetry and test rigs, including a Formula SAE data link and a low-cost wind tunnel.
+My main research is on truncated aerospike nozzles, using CFD and experiments to study base pressure, recirculation and plume behaviour. Alongside that, I build telemetry and test rigs: a validated Formula SAE data link, and a low-cost modular wind tunnel that is complete and now in research paper validation.
 
-### Active programs
+### Programs
 
-<img src="assets/dashboard.svg" alt="Active programs: aerospike nozzle research, Formula SAE telemetry, modular wind tunnel" width="100%">
+<img src="assets/dashboard.svg" alt="Programs: aerospike nozzle research in testing, validated Formula SAE telemetry, wind tunnel with research paper in validation" width="100%">
 
 ### Toolchain
 
